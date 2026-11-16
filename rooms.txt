@@ -1,0 +1,49 @@
+Home
+A small, worn-down shelter that barely keeps out the cold. Wind whistles through the gaps in the boarded-up windows, and the fireplace holds nothing but cold ash. A cot sits against one wall under a pile of moth-eaten blankets. Someone has pinned a curling piece of paper to the table with a rusty nail.
+
+A heavy wooden door in the floor leads down to the cellar, but it's jammed shut. The front door faces east toward the main road, and the back door opens south onto the garden.
+#
+Road
+A cracked, overgrown road stretches out in both directions. Weeds push up through the broken pavement, and a rusted-out car sits on its rims in the ditch, doors hanging open. Its trunk is still closed. Fresh boot prints in the mud tell you that you aren't the only one who walks this way.
+
+Your home lies to the west and the village to the east. To the south, the trees close in and the road gives way to the deep, dark woods.
+#
+Woods
+Tall trees surround you, their branches creaking in the wind. The light here is thin and gray, and every snapped twig makes you jump. Deep claw marks are gouged into the bark of a nearby oak, much too high up for anything friendly. Something metal glints in the leaves at the base of a stump.
+
+Through the thick brush you can see the main road to the north, the village farm to the east, and your tiny garden to the west. To the south, a dark opening in the hillside leads into a cave. It's far too dark to go in without a light.
+#
+Cave
+A dark, damp cave. Water drips somewhere in the distance. The walls are slick and cold, and the air smells of wet stone and something older. Bones crunch under your feet. You try not to look too closely at them.
+
+Behind you to the north, a faint light leads back to the woods. Above you, an odd staircase of ledges climbs toward a thin crack of daylight. You could probably climb up.
+#
+Abandoned Village
+Empty houses line a quiet street. Something feels off here. Curtains hang still behind broken windows, and a child's swing sways gently even though there is no wind. A hand-painted sign nailed to the well reads: TURN BACK. Every so often you could swear you hear footsteps that stop when you do.
+
+Not everyone has left, though. An old woman watches you from behind a cracked door, eyeing your hands as if she's waiting for you to offer her something.
+
+The main road to the west leads out of town. The village farm sits just to the south.
+#
+Newfoundland
+A wide, open land of flower fields stretches out before you, unexplored and untouched. Cool salt air rolls in from a rocky coastline in the distance, and the sun is warmer here than you remember it ever being back home. For the first time in a long time, nothing is chasing you.
+
+The world awaits.
+
+The tiny hole you squeezed through sits below you, leading back down to the cave and your old life.
+#
+Garden
+You really should take better care of this. Weeds have choked out half the rows, and the few tomato plants that survived are sagging under their own weight. A scarecrow slumps on its post, missing an arm and most of its stuffing. The birds aren't scared of it either.
+
+Your home sits just north of the garden. The woods to the east are filled with the unknown.
+#
+Farm
+The crop looks poor this year. Rows of withered corn rattle in the breeze, and the red barn leans so far to one side it looks like it's trying to lie down. The farmhouse door hangs wide open. Whoever lived here left in a hurry, and the smell of baked bread still drifts out of the kitchen.
+
+The village lies to the north, and the woods are to the west.
+#
+Cellar
+Dark and cold. Dad said to never come down here at night... The stairs groan under every step. Shelves of dusty jars line the walls, their contents long since turned to something gray and fuzzy. In the far corner, something scratches behind a stack of crates, then goes quiet.
+
+Your old stairs lead back up to your home and out of this creepy place.
+#
