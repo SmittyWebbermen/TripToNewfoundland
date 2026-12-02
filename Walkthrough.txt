@@ -1,0 +1,50 @@
+A Trip to Newfoundland - Walkthrough
+Tyler C Smith
+
+Commands to win, in order (start at Home):
+
+1.  go south
+2.  take tomatoes
+3.  go north
+4.  go east
+5.  go east
+6.  talk woman            (choose 3: "I need a way into my cellar.")
+7.  give tomatoes to woman
+8.  go west
+9.  go west
+10. use crowbar
+11. go down
+12. take lantern
+13. take jar
+14. go up
+15. go east
+16. go east
+17. go south
+18. take bread
+19. go west
+20. give bread to bear
+21. use lantern
+22. go south
+23. throw jar
+24. go up                 (YOU WIN)
+
+Fighting instead:
+- In the Woods: take knife, then attack bear with knife (one round per attack)
+- Keep attacking, or flee to run (the enemy heals if you leave)
+- eat bread heals you to 100
+- In the Cave: attack bandits with knife
+
+Secret ghost route:
+- In the Garden: search scarecrow, take sheet
+- wear sheet near the old woman, the bear or the bandits to scare them
+
+Pranks (the old woman remembers them):
+- use knife in the Village (carves the sign)
+- open car on the Road, take cassette, play cassette in the Village
+- wear the prize you get from the dance
+
+Ways to lose (game over, save file is deleted):
+- Losing a fight
+- Attacking the old woman
+
+Admin mode: run with the argument "admin" so losing keeps the save.
